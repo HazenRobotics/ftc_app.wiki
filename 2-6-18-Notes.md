@@ -12,7 +12,7 @@ Maybe fundraiser in future for personal ones?
 New Phones:
 Nice to get Java 8
 
-Test out wireless ADB
+Test out wireless ADB -- https://blog.jcole.us/2017/04/13/wireless-programming-for-ftc-robots/#add-several-useful-external-tools
 
 Internet:
 Set up relay for faster speed (Ask goldy/clark)
