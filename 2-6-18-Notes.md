@@ -12,7 +12,7 @@ Maybe fundraiser in future for personal ones?
 New Phones:
 Nice to get Java 8
 
-
+Test out wireless ADB
 
 Internet:
 Set up relay for faster speed (Ask goldy/clark)
@@ -31,8 +31,15 @@ Range Condition
 GyroTurn Conditon
 
 
-Premade Test Classes
+Premade Test Classes:
 Sensors
 Independently Control Drive Motors
 Regular Motor
-Servo
+Servo(Both press to go to position and stick to move)
+
+
+James will do input mapping/ others might help:
+Button combinations
+Pass button pointers
+Event Listening (Both single and repeated triggering)
+(Will replace button and toggle as special event listener types
