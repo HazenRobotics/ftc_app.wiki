@@ -1,1 +1,1 @@
-Welcome to the ftc_app wiki!
+Welcome to Hazen Robotics' FTC code repository. Before you commit, please read our [Contribution Guidelines](https://github.com/HazenRobotics/ftc_app/wiki/Contribution-Guidelines)
